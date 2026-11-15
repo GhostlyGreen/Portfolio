@@ -38,7 +38,7 @@
 
 body {
     background: linear-gradient(
-        90deg,
+        45deg,
         var(--green1),
         var(--green2)
     );
@@ -119,6 +119,7 @@ h2 {
   .altTextSmall:hover{
     color: var(--lightpurple5);
     text-shadow: 0 0 8px rgba(255, 156, 102, 0.4);
+    
 }
 
 
@@ -167,24 +168,17 @@ img {
 }
 
 .project-logo-borderless {
-
     border: 1.5px solid rgba(133, 204, 133, 0.35);
-    border-radius: 20px;
-    padding: 12px;                                
     background-color: rgba(255, 255, 255, 0.02);
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);  
-    
-
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);  
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3), 0 10px 25px rgba(0, 0, 0, 0.4);  
     width: 325px;
     border-radius: 20px;
-
-    transition: border-color 0.25s ease, transform 0.25s ease
-  }
+    transition: border 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
+}
 
 .project-logo-borderless:hover {
-  border-color: var(--lightpurple4);     
-  transform: translateY(-3px); 
+    border: 1.5px solid var(--lightpurple4); 
+    transform: translateY(-3px); 
 }
 
 
@@ -201,6 +195,7 @@ div a {
 
 div a:hover {
     color: var(--lightpurple4);
+    transform: translateY(-1px); 
     text-shadow: 0 0 8px rgba(255, 156, 102, 0.4);
 }
 
@@ -244,7 +239,7 @@ div a:hover {
     margin: 25px auto 25px 100px;
     padding: 30px;
 
-    background: rgba(0, 0, 0, 0.4);
+    background: rgba(0, 0, 0, 0.1);
     border-radius: 12px;
 
     text-align: left;
@@ -254,11 +249,8 @@ div a:hover {
     flex-shrink: 0;
     margin-right: 225px;
     margin-left: 75px;
-    
-    border-color: var(--lightpurple4);
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
 }
-
 
 /* =========================================================
    PROJECT-SPECIFIC IMAGES
@@ -300,8 +292,6 @@ div a:hover {
 .projects img {
     flex-shrink: 0;
     width: 350px;
-
-    border-color: var(--lightpurple4);
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
 }
 
@@ -420,5 +410,15 @@ div a:hover {
   border-radius: 12px;
   overflow: hidden;
   border: 1.5px solid rgba(165, 214, 167, 0.35); 
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+}
+
+.scritch-container {
+  max-width: 900px;
+  min-width: 23.4375vw;
+  margin: 30px auto;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1.5px solid rgba(165, 214, 167, 0.35);
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
 }

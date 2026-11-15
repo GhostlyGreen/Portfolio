@@ -1,35 +1,54 @@
-       :root {
-        --primary_background_color: #061217;
-        --secondary_background_color: #0a1d13;
-        --tertiary_background_color: #183F2C;
-        --text_color: #D2764F;
-        --text_color_alt: #d28b6c;
-        --text_color_body: #d19980;
-        --quote_color: #d28b6ce6;
-        }
 
-        header {    /*Flexblock for top menu*/
-            display: flex;        /*aligns horizontals*/ 
-            padding: 10px;
-        }
+/* =========================================================
+   VARIABLES
+========================================================= */
 
-        /*Division Styles*/
-        header div {
-            color: var(--secondary_background_color);
-            margin: 10px;
-            padding: 20px;
-            font-size: 30px;
-            color: var(--text_color);
-            text-align: center;
-            flex: 1;                /* makes all blocks same width */
-        }
+:root {    
+    --green1      : #00161A;
+    --green2      : #082621;
+    --green3      : #123524;
+    --green4      : #315938;
+    --green5      : #5F8058;
 
-        body {
-            background: linear-gradient(0deg, #0b0407, #0a1d13);
-            background-repeat: no-repeat;
-            background-attachment: fixed;
-            color: var(--text_color_body);
-            font-family: sans-serif;}
+
+    --lightgreen1 : #042126; 
+    --lightgreen2 : #134D43; 
+    --lightgreen3 : #1F5B3E; 
+    --lightgreen4 : #85CC85;
+    --lightgreen5 : #B6E6AC;
+
+    --lightgreen4Alpha :solid rgba(133, 204, 133, 0.35);
+    
+    --lightpurple1 : #260904;
+    --lightpurple2 : #4D131D;
+    --lightpurple3 : #5B1F3C;
+    --lightpurple4 : #CC85CC;
+    --lightpurple5 : #DCACE6;
+
+    --text_color: #E9C46A;
+    --text_color_alt: #E9C46A;
+    --text_color_body: #D19980;
+    --quote_color: #D28B6CE6;
+}
+
+
+/* =========================================================
+   GLOBAL STYLING
+========================================================= */
+
+body {
+    background: linear-gradient(
+        90deg,
+        var(--green1),
+        var(--green2)
+    );
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    color: var(--lightgreen5);
+    font-family: sans-serif;
+    text-align: center;
+}
 
 a {
     color: #C8E6D5;
@@ -37,242 +56,369 @@ a {
 }
 
 a:hover {
-    color: #ff9c66;
+    color: var(--lightpurple4);
 }
 
-h1{
-  font-size: 40px;  
-  font-family: "Montserrat", sans-serif;
-  font-optical-sizing: auto;
-  font-style: normal;
-  letter-spacing: -1px;
-  text-shadow: 0 0 3px rgba(255, 150, 80, 0.3);
-
+p {
+    color: var(--lightgreen4);
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
 }
 
-h2{
-  font-family: "Montserrat", sans-serif;
-  font-optical-sizing: auto;
-  font-style: normal;
+
+/* =========================================================
+   HEADER / NAVIGATION
+========================================================= */
+
+header {
+    display: flex;
+    padding: 10px;
 }
 
-p{
-   color: var(--text_color_body);
-  font-family: "Montserrat", sans-serif;
-  font-optical-sizing: auto;
-  font-style: normal;
-    
-}
-img {
-    width: 250px;
-    border-color: #d28b6c;
-    border-radius: 15px;
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);}
-    
+header div {
+    flex: 1;
+    margin: 10px;
+    padding: 20px;
 
-div a {
-    color: #C8E6D5;
-    text-decoration:none;
-    display:block}
-
-div a:hover{
-      color: #ff9c66;
-    text-shadow: 0 0 8px rgba(255, 156, 102, 0.4);}
-
-body {
+    color: var(--text_color);
+    font-size: 30px;
     text-align: center;
-    color: var(--text_color);}
+}
 
-#quote{
-  font-family: "Cormorant Garamond", serif;
-  font-optical-sizing: auto;
-  font-weight: 400;
-  font-style: italic;
-  font-size: 32px;
-  color: var(--quote_color);
-  margin: 35px}
+
+/* =========================================================
+   TYPOGRAPHY
+========================================================= */
+
+h1 {
+    font-family: "Montserrat", sans-serif;
+    font-size: 40px;
+    font-optical-sizing: auto;
+    font-style: normal;
+    letter-spacing: -1px;
+    text-shadow: 0 0 3px rgba(255, 150, 80, 0.3);
+}
+
+h2 {
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+.altTextSmall {
+    font-family: "Montserrat", sans-serif;
+    font-size: 20px;
+    font-optical-sizing: auto;
+    font-style: normal;
+    letter-spacing: -1px;
+    text-shadow: 0 0 3px rgba(255, 150, 80, 0.3);
+    transition: color 0.1s ease, text-shadow 0.1s ease
+}
+
+  .altTextSmall:hover{
+    color: var(--lightpurple5);
+    text-shadow: 0 0 8px rgba(255, 156, 102, 0.4);
+}
+
+
+.altTextMedium {
+    font-family: "Montserrat", sans-serif;
+    font-size: 30;
+    font-optical-sizing: auto;
+    font-style: normal;
+    letter-spacing: -1px;
+    text-shadow: 0 0 3px rgba(255, 150, 80, 0.3);
+}
+
+#quote {
+    margin: 35px;
+
+    color: var(--lightgreen4);
+    font-family: "Cormorant Garamond", serif;
+    font-size: 32px;
+    font-optical-sizing: auto;
+    font-style: italic;
+    font-weight: 400;
+}
 
 #roles {
-  letter-spacing: 2px;
-  text-transform: uppercase;
-  font-size: 25px;
+    font-size: 25px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
 }
 
+
+/* =========================================================
+   IMAGES
+========================================================= */
+
+img {
+
+}
+
+.project-logo {
+    width: 250px;
+    border-color: #D28B6C;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);  
+    width: 325px;
+    border-radius: 6px;
+}
+
+.project-logo-borderless {
+
+    border: 1.5px solid rgba(133, 204, 133, 0.35);
+    border-radius: 20px;
+    padding: 12px;                                
+    background-color: rgba(255, 255, 255, 0.02);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);  
     
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);  
+    width: 325px;
+    border-radius: 20px;
+
+    transition: border-color 0.25s ease, transform 0.25s ease
+  }
+
+.project-logo-borderless:hover {
+  border-color: var(--lightpurple4);     
+  transform: translateY(-3px); 
+}
+
+
+/* =========================================================
+   LINK STYLING
+========================================================= */
+
+div a {
+    display: block;
+    color: #C8E6D5;
+    text-decoration: none;
+    transition: color 0.1s ease, text-shadow 0.1s ease
+}
+
+div a:hover {
+    color: var(--lightpurple4);
+    text-shadow: 0 0 8px rgba(255, 156, 102, 0.4);
+}
+
+
+/* =========================================================
+   ABOUT SECTION
+========================================================= */
+
 .about p {
-font-size: 20px;
-margin: 25px;
-text-align: left;
-color: var(--text_color_body);
+    margin: 25px;
+
+    color: var(--lightgreen5);
+    font-size: 20px;
+    text-align: left;
 }
 
-.about h1{
-    margin: 25px
-
+.about h1 {
+    margin: 25px;
 }
 
-.about h2{
-    margin: 15px
+.about h2 {
+    margin: 15px;
 }
 
 .about-flex {
-  display: flex;
-  flex: 1;
-  align-items: center;
-  justify-content: space-between;
-  gap: 40px;
+    display: flex;
+    flex: 1;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
 }
 
 .about-block {
-  display: flex;
-  align-items: center;
-  gap: 40px;
-  text-align: left;
-  flex: 1;
-  flex-shrink: 0;
-  max-width: 1200px;
-  margin-left: 100px;
-  margin-right: auto;
-  padding: 30px;
-  background: rgba(0,0,0,0.4);
-  border-radius: 12px;
-  margin-top: 25px;
-  margin-bottom: 25px;
+    display: flex;
+    flex: 1;
+    flex-shrink: 0;
+    align-items: center;
+    gap: 40px;
+
+    max-width: 1200px;
+    margin: 25px auto 25px 100px;
+    padding: 30px;
+
+    background: rgba(0, 0, 0, 0.4);
+    border-radius: 12px;
+
+    text-align: left;
 }
 
-.about-image{
-  flex-shrink: 0;
-  margin-left: 75px;
-  margin-right: 225px;
-  border-color: #d28b6c;
-  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
-}
-
-#LysisLogo{
-  width: 325px;
-  border-radius: 6px;
-}
-
-#2360H{
-  width: 325px;
-  border-radius: 6px;
-}
-
-#FLStudio{
-  width: 600px;
-  border-radius: 6px;
+.about-image {
+    flex-shrink: 0;
+    margin-right: 225px;
+    margin-left: 75px;
+    
+    border-color: var(--lightpurple4);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
 }
 
 
-/* PROJECTS CSS */
+/* =========================================================
+   PROJECT-SPECIFIC IMAGES
+========================================================= */
 
-  /* ROOT*/
-  .projects p {
-  font-size: 20px;
-  margin: 25px;
-  text-align: left;
-  color: var(--text_color_body);
-  line-height: 1.7em;
-  }
+#LysisLogo,
+#2360H {
+    width: 325px;
+    border-radius: 6px;
+}
 
-  .projects h1{
-      margin: 25px;
-
-  }
-
-  .projects h2{
-      margin: 15px
-  }
-
-.projects img{
-  flex-shrink: 0;
-  border-color: #d28b6c;
-  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
-  width: 350px;
-  
+#FLStudio {
+    width: 600px;
+    border-radius: 6px;
 }
 
 
-#Chronomancerlogo2 {
-  background: rgba(0,0,0,0.5);
-  padding: 30px;
-  border-radius: 9px;}
-#LysisAbout{
-  background: rgba(0,0,0,0.5);
-  padding: 30px;
-  border-radius: 9px;}
+/* =========================================================
+   PROJECTS SECTION
+========================================================= */
 
-#linktitle{
-font-size: 30px;
-font-weight: bold;
-color: var(--text_color_body);
+.projects p {
+    margin: 25px;
 
+    color: var(--lightgreen5);
+    font-size: 20px;
+    line-height: 1.7em;
+    text-align: left;
 }
 
-  /* DROPDOWN MENU*/
+.projects h1 {
+    margin: 25px;
+}
 
-  .project-block {
+.projects h2 {
+    margin: 15px;
+}
+
+.projects img {
+    flex-shrink: 0;
+    width: 350px;
+
+    border-color: var(--lightpurple4);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+
+/* =========================================================
+   PROJECT CONTENT BLOCKS
+========================================================= */
+
+#Chronomancerlogo2,
+#LysisAbout {
+    padding: 30px;
+    background: rgba(0, 0, 0, 0.5);
+    border-radius: 9px;
+}
+
+#linktitle {
+    color: var(--lightgreen4);
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.project-block {
     width: 100%;
     max-width: 1200px;
-    margin: 0px ;   /* centers automatically */
+    margin: 0;
 }
-    .collapsible {
-      box-sizing: border-box;
-      width: 80%;
-      margin: 0 ;   
-      background-color: rgba(0, 0, 0, 0.4);
-      color: var(--text_color);
-      cursor: pointer;
-      padding: 18px;
-      border: none;
-      text-align: left;
-      font-size: 20px;
-      font-weight:500;
-      border-radius: 12px;
+
+
+/* =========================================================
+   COLLAPSIBLE MENU
+========================================================= */
+
+.collapsible {
+    box-sizing: border-box;
+    width: 80%;
+    margin: 0;
+    padding: 18px;
+
+    background-color: rgba(0, 0, 0, 0.4);
+    border: none;
+    border-radius: 12px;
+
+    color: var(--lightgreen4);
+    cursor: pointer;
+    font-size: 20px;
+    font-weight: 500;
+    text-align: left;
 }
-  /* HOVER VFX*/
-  .active, .collapsible:hover {
+
+/* Hover / Active Effects */
+
+.active,
+.collapsible:hover {
     background-color: rgba(0, 0, 0, 0.75);
     text-shadow: 0 0 8px rgba(255, 156, 102, 0.4);
-    }
-
-
-
-  /* COLLASPSE STYLING */
-
-    .content {
-      box-sizing: border-box;
-      transform: translateX(10px);
-      width: 80%;
-      max-width: 1200px;
-      text-align: left;
-      margin: 0 auto;  
-      margin-top: 0px;
-      max-height: 0;
-      overflow: hidden;
-      transition: max-height 0.4s ease;
-      background-color: rgba(0, 0, 0, 0.4);
-      padding: 0 18px;
-      border-radius: 12px;
-    }
-  
-.collapsible:after {
-  content: '\002B';
-  color: var(--text_color);
-  font-weight: bold;
-  float: right;
-  margin-left: 5px;
+    
 }
 
-.active:after {
-  content: "\2212";}
+/* Expand / Collapse Icons */
+
+.collapsible::after {
+    content: "\002B";
+    float: right;
+
+    margin-left: 5px;
+    color: var(--lightgreen4);
+    font-weight: bold;
+}
+
+.active::after {
+    content: "\2212";
+}
+
+
+/* =========================================================
+   COLLAPSIBLE CONTENT
+========================================================= */
+
+.content {
+    box-sizing: border-box;
+    width: 80%;
+    max-width: 1200px;
+    max-height: 0;
+
+    margin: 0 auto;
+    margin-top: 0;
+    padding: 0 18px;
+
+    overflow: hidden;
+    transform: translateX(10px);
+    transition: max-height 0.4s ease;
+
+    background-color: rgba(0, 0, 0, 0.4);
+    border-radius: 12px;
+
+    text-align: left;
+}
 
 .content.open {
-  max-height: 500px; /* adjust if needed */}
+    max-height: 500px;
+}
 
-  /* AUDIO STYLING*/
 
-  .content audio {
-  display: block;
-  margin: 15px 0;
+/* =========================================================
+   AUDIO
+========================================================= */
+
+.content audio {
+    display: block;
+    margin: 15px 0;
+}
+
+.pdf-container {
+  max-width: 800px;
+  margin: 20px auto;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1.5px solid rgba(165, 214, 167, 0.35); 
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
 }
